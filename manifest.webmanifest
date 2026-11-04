@@ -1,0 +1,31 @@
+{
+ "name": "Delyse Label",
+ "short_name": "Delyse Label",
+ "description": "In nhãn giao hàng, lưu địa chỉ nhận và đồng bộ giữa điện thoại và máy tính.",
+ "lang": "vi",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#FBE5D6",
+ "theme_color": "#404040",
+ "icons": [
+  {
+   "src": "a/192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "a/512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "a/m512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
