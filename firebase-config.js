@@ -4,4 +4,11 @@
    (lấy 4 giá trị ở Firebase Console → Project settings → General → Your apps → Web).
    Giá trị này công khai theo thiết kế của Firebase. Chưa điền (null) thì app dùng tài khoản quản trị nội bộ.
    Các bản cập nhật app sau này KHÔNG kèm file này, nên cấu hình của bạn không bị ghi đè. */
-window.DELYSE_FIREBASE = null;
+window.DELYSE_FIREBASE = {
+  apiKey: "AIzaSyAVtW_y9C5V6JcS8duAQdXC2fqNe3sjNVI",
+  authDomain: "delyse-label.firebaseapp.com",
+  projectId: "delyse-label",
+  storageBucket: "delyse-label.firebasestorage.app",
+  messagingSenderId: "887683926107",
+  appId: "1:887683926107:web:20c4ac512ff6e00056d77e"
+};
