@@ -1,5 +1,5 @@
 /* Service worker network-first: có mạng thì lấy bản mới, mất mạng thì dùng bản đã lưu. */
-const PREFIX='delyse-label-',CACHE=PREFIX+'v1.0';
+const PREFIX='delyse-label-',CACHE=PREFIX+'v1.1';
 const FILES=['./','index.html','firebase-config.js','manifest.webmanifest','a/180.png','a/192.png','a/512.png','a/v.json'];
 const key=r=>{const u=new URL(r.url);return new Request(u.origin+u.pathname)};
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>Promise.all(FILES.map(f=>fetch(new Request(f,{cache:'reload'})).then(r=>r.ok?c.put(key(new Request(f,{cache:'reload'})),r):0).catch(()=>0)))).then(()=>self.skipWaiting()))});
